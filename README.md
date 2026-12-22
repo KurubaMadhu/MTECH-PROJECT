@@ -1,4 +1,3 @@
-# MTECH-PROJECT
 # AI Resume–Job Match Analyzer
 
 A Python + NLP web application that analyzes how well a resume matches a
